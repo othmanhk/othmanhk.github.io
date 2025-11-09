@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Othman Hekkouri — Mobile Developer</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="container">
+    <h1>Othman Hekkouri</h1>
+    <p>Mobile Developer — iOS (Swift/SwiftUI), React Native, React</p>
+    <nav>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section id="intro" class="card">
+      <p>I build modern mobile apps with Swift/SwiftUI and React Native, plus React dashboards for the web. I care about clean architecture, performance, and CI/CD from prototype to App Store/Play.</p>
+    </section>
+
+    <section id="projects" class="grid">
+      <article class="card">
+        <h3>iOS — Finance Tracker (Swift/SwiftUI)</h3>
+        <p>CoreData, charts, push notifications. <a href="#">App Store</a> · <a href="projects/case-study-1.md">Case study</a></p>
+      </article>
+      <article class="card">
+        <h3>React Native — Shop App</h3>
+        <p>Offline sync, Firebase Auth, Stripe payments. <a href="#">Store</a> · <a href="projects/case-study-2.md">Case study</a></p>
+      </article>
+      <article class="card">
+        <h3>React — Analytics Dashboard</h3>
+        <p>Real-time metrics with Firebase/Node. <a href="#">Demo</a> · <a href="projects/case-study-3.md">Case study</a></p>
+      </article>
+    </section>
+
+    <section id="skills" class="card">
+      <ul class="tags">
+        <li>Swift</li><li>SwiftUI</li><li>iOS</li>
+        <li>React Native</li><li>React</li><li>TypeScript</li>
+        <li>Firebase</li><li>Node</li><li>REST</li><li>GraphQL</li><li>CI/CD</li>
+      </ul>
+    </section>
+
+    <section id="contact" class="card">
+      <p><strong>Contact:</strong> <a href="mailto:you@example.com">you@example.com</a> · 
+      <a href="https://linkedin.com/in/othman-hekkouri">LinkedIn</a> · 
+      <a href="https://github.com/othmanhk">GitHub</a></p>
+    </section>
+  </main>
+
+  <footer class="container foot">
+    <small>© <span id="y"></span> Othman Hekkouri</small>
+  </footer>
+
+<script>
+  document.getElementById('y').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
